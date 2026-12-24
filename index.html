@@ -64,13 +64,13 @@
           </p>
         </div>
 
-        <figure class="panel" aria-label="Architecture of a time-aware RAG system">
-          <figcaption>time_aware_rag</figcaption>
+        <figure class="panel" aria-label="Architecture of a RAG travel assistant">
+          <figcaption>travel_assistant_rag</figcaption>
           <ol class="stack">
-            <li><div><strong>Request</strong><small>A question or an automated validation job</small></div><span class="chip c1">Input</span></li>
-            <li><div><strong>Freshness-aware retrieval</strong><small>Search, then temporal reranking</small></div><span class="chip c2">Context</span></li>
-            <li><div><strong>Fine-tuned model</strong><small>Served through Amazon Bedrock</small></div><span class="chip c3">Reasoning</span></li>
-            <li><div><strong>LLM-as-judge</strong><small>Answers scored against a rubric</small></div><span class="chip c4">Evaluation</span></li>
+            <li><div><strong>Travel request</strong><small>A travel agent describes the trip</small></div><span class="chip c1">Input</span></li>
+            <li><div><strong>Embeddings</strong><small>Amazon Titan turns the request into vectors</small></div><span class="chip c2">Encoding</span></li>
+            <li><div><strong>Vector search</strong><small>OpenSearch finds relevant travel content</small></div><span class="chip c4">Retrieval</span></li>
+            <li><div><strong>Itinerary draft</strong><small>An LLM on Amazon Bedrock writes the plan</small></div><span class="chip c3">Generation</span></li>
           </ol>
         </figure>
       </div>
@@ -110,11 +110,20 @@
 
         <article class="case">
           <div>
-            <h3>Time-aware RAG for automated validation</h3>
-            <p>An agentic GenAI system that validates against knowledge that changes over time, so newer sources outrank stale ones.</p>
-            <p class="tags">Amazon Bedrock, RAG, fine-tuning, LLM-as-judge</p>
+            <h3>RAG travel assistant</h3>
+            <p>Helps travel agents prepare itineraries in minutes instead of hours, with a response time target of under 8 seconds.</p>
+            <p class="tags">Amazon Bedrock, Titan embeddings, OpenSearch</p>
           </div>
-          <ol class="flow"><li>Request</li><li>Fresh retrieval</li><li>Temporal rerank</li><li>Fine-tuned LLM</li><li>Judge</li></ol>
+          <ol class="flow"><li>Travel request</li><li>Embeddings</li><li>Vector search</li><li>LLM</li><li>Itinerary</li></ol>
+        </article>
+
+        <article class="case">
+          <div>
+            <h3>Multi-agent reliability engineering</h3>
+            <p>A supervisor coordinates specialized agents that read code repositories, map service dependencies and draft service objectives and monitoring dashboards. An LLM judge evaluates the output. Work that took weeks now takes days.</p>
+            <p class="tags">Multi-agent orchestration, LLM-as-judge, Amazon Bedrock</p>
+          </div>
+          <ol class="flow"><li>Code repository</li><li>Supervisor</li><li>Specialist agents</li><li>LLM judge</li><li>Monitoring plan</li></ol>
         </article>
 
         <article class="case">
@@ -230,8 +239,9 @@
               <h3>Vice President, Machine Learning Engineer</h3>
               <p class="org">JPMorgan Chase, Delaware</p>
               <ul>
-                <li>Built an ML observability score that combines incidents, alerts, outages and monitoring coverage to guide budgeting.</li>
-                <li>Developed an agentic validation system with time-aware RAG, fine-tuned models and LLM-as-judge evaluation on Amazon Bedrock.</li>
+                <li>Architected and shipped a RAG travel assistant on AWS that cut itinerary preparation from hours to minutes.</li>
+                <li>Designed multi-agent workflows that automate monitoring setup and troubleshooting, reducing manual effort by 30%.</li>
+                <li>Built an ML observability score that combines incidents, alerts, outages and monitoring coverage to guide decisions.</li>
                 <li>Deployed containerized inference services on Amazon ECS and Fargate, reducing prediction latency by 15%.</li>
                 <li>Architected batch inference pipelines with PySpark and Amazon EMR.</li>
               </ul>
