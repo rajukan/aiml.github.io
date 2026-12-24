@@ -54,7 +54,7 @@
             19+ years in software engineering, the last 5+ in machine learning, generative AI and MLOps.
           </p>
           <div class="actions">
-            <a href="#projects" class="btn btn-primary">View projects</a>
+            <a href="#work" class="btn btn-primary">View projects</a>
             <a href="assets/resume/Gyan_Machine_learning_Resume.docx" class="btn" download>Download résumé</a>
           </div>
           <p class="links">
@@ -67,10 +67,10 @@
         <figure class="panel" aria-label="Architecture of a RAG travel assistant">
           <figcaption>travel_assistant_rag</figcaption>
           <ol class="stack">
-            <li><div><strong>Travel request</strong><small>A travel agent describes the trip</small></div><span class="chip c1">Input</span></li>
-            <li><div><strong>Embeddings</strong><small>Amazon Titan turns the request into vectors</small></div><span class="chip c2">Encoding</span></li>
-            <li><div><strong>Vector search</strong><small>OpenSearch finds relevant travel content</small></div><span class="chip c4">Retrieval</span></li>
-            <li><div><strong>Itinerary draft</strong><small>An LLM on Amazon Bedrock writes the plan</small></div><span class="chip c3">Generation</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12 7.6L3 21l1.9-6A8.4 8.4 0 1 1 21 11.5z"/></svg><div><strong>Travel request</strong><small>A travel agent describes the trip</small></div><span class="chip c1">Input</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg><div><strong>Embeddings</strong><small>Amazon Titan turns the request into vectors</small></div><span class="chip c2">Encoding</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><div><strong>Vector search</strong><small>OpenSearch finds relevant travel content</small></div><span class="chip c4">Retrieval</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><div><strong>Itinerary draft</strong><small>An LLM on Amazon Bedrock writes the plan</small></div><span class="chip c3">Generation</span></li>
           </ol>
         </figure>
       </div>
@@ -78,9 +78,9 @@
 
     <section id="about" class="alt">
       <div class="container about-grid">
-        <img src="assets/img/profile.jpg" alt="Portrait of Gyan Kannur" width="220" height="220" />
+        <div class="portrait"><img src="assets/img/profile.jpg" alt="Portrait of Gyan Kannur" width="220" height="220" /></div>
         <div>
-          <h2>From infrastructure to intelligent systems</h2>
+          <p class="kicker">About me</p><h2>From infrastructure to intelligent systems</h2>
           <p>
             I started in e-commerce software, moved through DevOps and cloud migration, and now work on
             machine learning full time. That background shapes how I build models: deployment, monitoring
@@ -103,135 +103,111 @@
 
     <section id="work">
       <div class="container">
-        <div class="head">
-          <h2>Selected work</h2>
-          <p>Systems I built at JPMorgan Chase, described at a high level. The code and data are private.</p>
+        <div class="head"><p class="kicker">Selected work</p><h2>Enterprise AI systems</h2>
+          <p>Systems I built at JPMorgan Chase, described at a high level. The code and data are private.</p></div>
+        <div class="cards">
+        <article class="card">
+          <header><div><h3>RAG Travel Assistant</h3><p class="card-sub">Itinerary planning for travel agents</p></div><span class="pill p-good">Shipped</span></header>
+          <p class="desc">Turns a travel agent's request into a draft itinerary grounded in retrieved travel content. Preparation dropped from hours to minutes.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Travel request</strong><small>Plain language</small></li><li><strong>Embeddings</strong><small>Amazon Titan</small></li><li><strong>Vector search</strong><small>OpenSearch</small></li><li><strong>LLM</strong><small>Amazon Bedrock</small></li><li><strong>Itinerary</strong><small>Ready to review</small></li></ol></div>
+          <ul class="checks"><li>Preparation time cut from hours to minutes</li><li>Response time target under 8 seconds</li><li>Answers grounded in retrieved content</li><li>Runs on AWS</li></ul>
+          <footer><ul class="chips"><li>RAG</li><li>Amazon Bedrock</li><li>Titan Embeddings</li><li>OpenSearch</li></ul></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>Multi-Agent Reliability Engineering</h3><p class="card-sub">Agents that read code and plan monitoring</p></div><span class="pill p-violet">Enterprise</span></header>
+          <p class="desc">A supervisor coordinates specialized agents that study code repositories and prepare what a service needs before it can be monitored well.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Code repository</strong><small>Git</small></li><li><strong>Supervisor</strong><small>Plans and routes</small></li><li><strong>Specialist agents</strong><small>Focused analysis</small></li><li><strong>LLM judge</strong><small>Checks quality</small></li><li><strong>Monitoring plan</strong><small>SLOs, dashboards</small></li></ol></div>
+          <ul class="checks"><li>Maps service dependencies and call flows</li><li>Drafts service objectives and dashboard needs</li><li>LLM-as-judge evaluation of agent output</li><li>Delivery time cut from weeks to days</li></ul>
+          <footer><ul class="chips"><li>Multi-Agent</li><li>LLM-as-Judge</li><li>Amazon Bedrock</li><li>Python</li></ul></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>Observability Scoring Model</h3><p class="card-sub">A credit score for application health</p></div><span class="pill p-violet">Enterprise</span></header>
+          <p class="desc">Combines scattered operational signals into one application score that leaders can use in budgeting decisions.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Signals</strong><small>Incidents, alerts</small></li><li><strong>Features</strong><small>Outages, coverage</small></li><li><strong>ML model</strong><small>Scoring</small></li><li><strong>Unified score</strong><small>Per application</small></li><li><strong>Decisions</strong><small>Budget priorities</small></li></ol></div>
+          <ul class="checks"><li>One comparable score per application</li><li>Combines incidents, alerts and outages</li><li>Includes monitoring coverage and vulnerabilities</li><li>Supports data-informed budgeting</li></ul>
+          <footer><ul class="chips"><li>Machine Learning</li><li>Feature Engineering</li><li>Observability</li></ul></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>AIOps Anomaly Localization</h3><p class="card-sub">Finding the service where a problem starts</p></div><span class="pill p-violet">Enterprise</span></header>
+          <p class="desc">Applies hybrid machine learning to tracing logs to detect anomalies and locate them across connected microservices.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Trace logs</strong><small>Splunk, Dynatrace</small></li><li><strong>Hybrid ML</strong><small>Detection</small></li><li><strong>Anomaly</strong><small>Flagged</small></li><li><strong>Localization</strong><small>Across services</small></li><li><strong>Source service</strong><small>Where to look</small></li></ol></div>
+          <ul class="checks"><li>Works across connected microservices</li><li>Uses existing tracing data</li><li>Points to a service, beyond raising an alert</li><li>Improves mean time to detect</li></ul>
+          <footer><ul class="chips"><li>Anomaly Detection</li><li>Splunk</li><li>Dynatrace</li><li>Python</li></ul></footer>
+        </article>
         </div>
-
-        <article class="case">
-          <div>
-            <h3>RAG travel assistant</h3>
-            <p>Helps travel agents prepare itineraries in minutes instead of hours, with a response time target of under 8 seconds.</p>
-            <p class="tags">Amazon Bedrock, Titan embeddings, OpenSearch</p>
-          </div>
-          <ol class="flow"><li>Travel request</li><li>Embeddings</li><li>Vector search</li><li>LLM</li><li>Itinerary</li></ol>
-        </article>
-
-        <article class="case">
-          <div>
-            <h3>Multi-agent reliability engineering</h3>
-            <p>A supervisor coordinates specialized agents that read code repositories, map service dependencies and draft service objectives and monitoring dashboards. An LLM judge evaluates the output. Work that took weeks now takes days.</p>
-            <p class="tags">Multi-agent orchestration, LLM-as-judge, Amazon Bedrock</p>
-          </div>
-          <ol class="flow"><li>Code repository</li><li>Supervisor</li><li>Specialist agents</li><li>LLM judge</li><li>Monitoring plan</li></ol>
-        </article>
-
-        <article class="case">
-          <div>
-            <h3>Observability scoring model</h3>
-            <p>Works like a credit score for application health. It turns incidents, alerts, outages and monitoring coverage into one number that informs budgeting decisions.</p>
-            <p class="tags">Feature engineering, scoring, observability data</p>
-          </div>
-          <ol class="flow"><li>Operational signals</li><li>Features</li><li>ML model</li><li>Unified score</li><li>Budget decisions</li></ol>
-        </article>
-
-        <article class="case">
-          <div>
-            <h3>AIOps anomaly localization</h3>
-            <p>Hybrid ML over tracing logs that finds anomalies and points to the microservice where they start.</p>
-            <p class="tags">Splunk, Dynatrace, anomaly detection, tracing</p>
-          </div>
-          <ol class="flow"><li>Trace logs</li><li>Hybrid ML</li><li>Anomaly</li><li>Service located</li></ol>
-        </article>
       </div>
     </section>
 
     <section id="projects" class="alt">
       <div class="container">
-        <div class="head">
-          <h2>Open projects</h2>
-          <p>Personal and graduate work, with code you can read. Results come from the linked notebooks.</p>
+        <div class="head"><p class="kicker">Open projects</p><h2>Code you can read</h2>
+          <p>Personal and graduate work. Results come from the linked notebooks.</p></div>
+        <div class="cards">
+        <article class="card">
+          <header><div><h3>ADHD Support Chatbot</h3><p class="card-sub">Fine-tuned model with grounded answers</p></div><span class="pill p-info">Graduate project</span></header>
+          <p class="desc">A Streamlit chatbot on a fine-tuned GPT-3.5 model. The project notebook adds RAG over a curated corpus and checks answers against it.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Question</strong><small>Streamlit</small></li><li><strong>Retrieval</strong><small>Chroma</small></li><li><strong>Grounded answer</strong><small>OpenAI model</small></li><li><strong>Validation</strong><small>Against sources</small></li></ol></div>
+          <ul class="checks"><li>Covers ADHD, anxiety, autism and ODD</li><li>Retrieves context before answering</li><li>Validates answers after generation</li><li>Prompted not to diagnose</li></ul>
+          <footer><ul class="chips"><li>OpenAI</li><li>LangChain</li><li>Chroma</li><li>Streamlit</li></ul><a class="btn" href="https://github.com/rajukan/generative-ai/tree/main/project" target="_blank" rel="noopener">View code<span class="sr"> for ADHD Support Chatbot</span></a></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>Diabetes Diagnosis with Ensembles</h3><p class="card-sub">Catching more true cases</p></div><span class="pill p-info">Capstone</span></header>
+          <p class="desc">Compares voting, bagging and stacking against a tuned baseline from a research paper. Bagging scored best because it misses fewer true cases.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Patient data</strong><small>Clinical features</small></li><li><strong>Preprocessing</strong><small>Fit on training only</small></li><li><strong>Ensembles</strong><small>Vote, bag, stack</small></li><li><strong>Calibration</strong><small>Threshold 0.35</small></li><li><strong>Evaluation</strong><small>McNemar test</small></li></ol></div>
+          <dl class="stats"><div><dd>0.80</dd><dt>Recall, bagging</dt></div><div><dd>0.69</dd><dt>Recall, baseline</dt></div><div><dd>0.84</dd><dt>AUC, bagging</dt></div></dl>
+          <footer><ul class="chips"><li>scikit-learn</li><li>Ensembles</li><li>Calibration</li></ul><a class="btn" href="https://github.com/rajukan/ml-capstones/blob/main/diabetes-ensemble/gyan-capstone-1-ensembles.ipynb" target="_blank" rel="noopener">View notebook<span class="sr"> for Diabetes Diagnosis with Ensembles</span></a></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>Retail Sales Prediction</h3><p class="card-sub">Product sales across BigMart outlets</p></div><span class="pill p-info">Capstone</span></header>
+          <p class="desc">Predicts product-level sales with bagging over tuned gradient boosting. Results on unseen data match cross-validation.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Sales data</strong><small>8,523 rows</small></li><li><strong>Imputation</strong><small>By product group</small></li><li><strong>Outlier study</strong><small>PyOD</small></li><li><strong>Model</strong><small>Bagging + boosting</small></li><li><strong>Holdout test</strong><small>Untouched data</small></li></ol></div>
+          <dl class="stats"><div><dd>0.74</dd><dt>Holdout R²</dt></div><div><dd>0.52</dd><dt>Holdout RMSE, log</dt></div><div><dd>0.52</dd><dt>Cross-validated RMSE, log</dt></div></dl>
+          <footer><ul class="chips"><li>scikit-learn</li><li>PyOD</li><li>Gradient Boosting</li></ul><a class="btn" href="https://github.com/rajukan/ml-capstones/blob/main/bigmart/Big-mart-sales-prediction.ipynb" target="_blank" rel="noopener">View notebook<span class="sr"> for Retail Sales Prediction</span></a></footer>
+        </article>
+        <article class="card">
+          <header><div><h3>Agents with LangChain and LangGraph</h3><p class="card-sub">From prompt chains to stateful agents</p></div><span class="pill p-good">Open source</span></header>
+          <p class="desc">Working notebooks for agents that route between steps, call tools, remember a conversation and run on local models.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>User</strong><small>Prompt</small></li><li><strong>Agent state</strong><small>LangGraph</small></li><li><strong>Tool calls</strong><small>Search, location</small></li><li><strong>Memory</strong><small>Checkpoints</small></li><li><strong>Answer</strong><small>Local or hosted LLM</small></li></ol></div>
+          <ul class="checks"><li>Conditional routing and tool nodes</li><li>Travel agent with vector search over PDFs</li><li>Runs on Llama 3.2 through Ollama</li><li>RAG evaluation with DeepEval</li></ul>
+          <footer><ul class="chips"><li>LangGraph</li><li>LangChain</li><li>Ollama</li><li>DeepEval</li></ul><a class="btn" href="https://github.com/rajukan/grk_langchain_langgraph" target="_blank" rel="noopener">View code<span class="sr"> for Agents with LangChain and LangGraph</span></a></footer>
+        </article>
         </div>
-
-        <div class="grid">
-          <article class="card">
-            <h3>ADHD support chatbot</h3>
-            <p>A Streamlit chatbot on a fine-tuned GPT-3.5 model. The project notebook adds RAG over a curated reference corpus, then checks each answer against the retrieved text.</p>
-            <ol class="flow"><li>Question</li><li>Chroma retrieval</li><li>Grounded answer</li><li>Validation</li></ol>
-            <details>
-              <summary>How it works</summary>
-              <ul>
-                <li>Reference text covers ADHD, anxiety, autism and ODD, so the bot can separate overlapping symptoms.</li>
-                <li>One path retrieves context before answering. Another validates an answer after it is generated.</li>
-                <li>Prompts tell the model not to diagnose and to refer people to professionals.</li>
-              </ul>
-            </details>
-            <p class="tags">OpenAI, LangChain, Chroma, Streamlit</p>
-            <a class="more" href="https://github.com/rajukan/generative-ai/tree/main/project" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="card">
-            <h3>Diabetes diagnosis with ensembles</h3>
-            <p>Compares voting, bagging and stacking against a tuned baseline from a research paper. Bagging won on a clinical score because it misses fewer true cases.</p>
-            <dl class="stats"><div><dt>Recall, bagging</dt><dd>0.80</dd></div><div><dt>Recall, baseline</dt><dd>0.69</dd></div><div><dt>AUC, bagging</dt><dd>0.84</dd></div></dl>
-            <details>
-              <summary>How it works</summary>
-              <ul>
-                <li>Imputation, scaling, tuning and calibration are fitted on training data only.</li>
-                <li>The decision threshold is 0.35, which favors catching true cases over avoiding false alarms.</li>
-                <li>McNemar's test checks whether differences between models are significant.</li>
-              </ul>
-            </details>
-            <p class="tags">scikit-learn, ensembles, calibration</p>
-            <a class="more" href="https://github.com/rajukan/ml-capstones/blob/main/diabetes-ensemble/gyan-capstone-1-ensembles.ipynb" target="_blank" rel="noopener">View notebook</a>
-          </article>
-
-          <article class="card">
-            <h3>Retail sales prediction</h3>
-            <p>Predicts product sales across BigMart outlets. The final model bags a tuned gradient boosting regressor and scores about the same on unseen data as in cross-validation.</p>
-            <dl class="stats"><div><dt>Holdout R²</dt><dd>0.74</dd></div><div><dt>Holdout RMSE (log)</dt><dd>0.52</dd></div><div><dt>CV RMSE (log)</dt><dd>0.52</dd></div></dl>
-            <details>
-              <summary>How it works</summary>
-              <ul>
-                <li>Missing weights and visibility are imputed from product groups, using training data only.</li>
-                <li>A companion notebook compares PyOD outlier detectors, including isolation forest, LOF and KNN.</li>
-                <li>Candidate models are compared with 5-fold cross-validation and one untouched holdout set.</li>
-              </ul>
-            </details>
-            <p class="tags">scikit-learn, PyOD, gradient boosting</p>
-            <a class="more" href="https://github.com/rajukan/ml-capstones/blob/main/bigmart/Big-mart-sales-prediction.ipynb" target="_blank" rel="noopener">View notebook</a>
-          </article>
-
-          <article class="card">
-            <h3>Agents with LangChain and LangGraph</h3>
-            <p>Working notebooks that go from prompt chains to stateful agents that call tools, remember a conversation and run on local models.</p>
-            <ol class="flow"><li>User</li><li>Agent state</li><li>Tool calls</li><li>Memory</li><li>Answer</li></ol>
-            <details>
-              <summary>How it works</summary>
-              <ul>
-                <li>LangGraph chatbots use conditional routing, tool nodes and saved memory.</li>
-                <li>A travel agent combines vector search over PDFs with location and distance tools, on Llama 3.2.</li>
-                <li>RAG notebooks cover query transformation and evaluation with DeepEval.</li>
-              </ul>
-            </details>
-            <p class="tags">LangGraph, LangChain, Ollama, DeepEval</p>
-            <a class="more" href="https://github.com/rajukan/grk_langchain_langgraph" target="_blank" rel="noopener">View code</a>
-          </article>
+        <div class="cards pair">
+        <article class="card small">
+          <header><div><h3>Bayesian Hyperparameter Optimization</h3><p class="card-sub">Smarter model tuning</p></div><span class="pill p-good">Open source</span></header>
+          <p class="desc">Optuna, HyperOpt and Ray Tune, alongside grid and random search.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Search space</strong></li><li><strong>Sampler</strong></li><li><strong>Trials</strong></li><li><strong>Best model</strong></li></ol></div>
+          
+          <footer><ul class="chips"><li>Optuna</li><li>Ray Tune</li><li>XGBoost</li></ul><a class="btn" href="https://github.com/rajukan/bayesian-optimization" target="_blank" rel="noopener">View code<span class="sr"> for Bayesian Hyperparameter Optimization</span></a></footer>
+        </article>
+        <article class="card small">
+          <header><div><h3>SHAP and LIME Examples</h3><p class="card-sub">Explaining predictions</p></div><span class="pill p-good">Open source</span></header>
+          <p class="desc">Global and local explanations for regression and classification models.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Model</strong></li><li><strong>Explainer</strong></li><li><strong>Global view</strong></li><li><strong>Local view</strong></li></ol></div>
+          
+          <footer><ul class="chips"><li>SHAP</li><li>LIME</li><li>XGBoost</li></ul><a class="btn" href="https://github.com/rajukan/shap-lime-explainability" target="_blank" rel="noopener">View code<span class="sr"> for SHAP and LIME Examples</span></a></footer>
+        </article>
+        <article class="card small">
+          <header><div><h3>Heart Disease Explainability</h3><p class="card-sub">SHAP on a neural network</p></div><span class="pill p-info">Graduate project</span></header>
+          <p class="desc">Shows which clinical features drive a neural network's predictions.</p>
+          <div class="arch"><p class="arch-label">System architecture</p><ol class="flow"><li><strong>Clinical data</strong></li><li><strong>Neural net</strong></li><li><strong>SHAP</strong></li><li><strong>Feature impact</strong></li></ol></div>
+          
+          <footer><ul class="chips"><li>scikit-learn</li><li>SHAP</li></ul><a class="btn" href="https://github.com/rajukan/ml-capstones/blob/main/heart-prediction-explainability/dsc-680-heart_disease_prediction.ipynb" target="_blank" rel="noopener">View notebook<span class="sr"> for Heart Disease Explainability</span></a></footer>
+        </article>
+        <article class="card small">
+          <header><div><h3>Machine Learning Code Collection</h3><p class="card-sub">Core algorithms with notes</p></div><span class="pill p-good">Open source</span></header>
+          <p class="desc">Notebooks and scripts for core algorithms, some written from scratch.</p>
+          <div class="arch"><p class="arch-label">Topics</p><ol class="flow topics"><li><strong>Regression</strong></li><li><strong>Trees</strong></li><li><strong>Clustering</strong></li><li><strong>Boosting</strong></li></ol></div>
+          
+          <footer><ul class="chips"><li>Python</li><li>scikit-learn</li></ul><a class="btn" href="https://github.com/rajukan/grk_machine_learning_code" target="_blank" rel="noopener">View code<span class="sr"> for Machine Learning Code Collection</span></a></footer>
+        </article>
         </div>
-
-        <h3 class="sub">More code</h3>
-        <ul class="rows">
-          <li><a href="https://github.com/rajukan/bayesian-optimization" target="_blank" rel="noopener">Bayesian hyperparameter optimization</a><span>Optuna, HyperOpt and Ray Tune, alongside grid and random search</span></li>
-          <li><a href="https://github.com/rajukan/shap-lime-explainability" target="_blank" rel="noopener">SHAP and LIME examples</a><span>Global and local explanations for regression and classification models</span></li>
-          <li><a href="https://github.com/rajukan/ml-capstones/blob/main/heart-prediction-explainability/dsc-680-heart_disease_prediction.ipynb" target="_blank" rel="noopener">Heart disease explainability</a><span>Explaining a neural network's predictions with SHAP</span></li>
-          <li><a href="https://github.com/rajukan/grk_machine_learning_code" target="_blank" rel="noopener">Machine learning code collection</a><span>Core algorithms, some written from scratch, with notes</span></li>
-        </ul>
       </div>
     </section>
 
     <section id="experience">
       <div class="container">
-        <div class="head"><h2>Experience</h2></div>
+        <div class="head"><p class="kicker">Career</p><h2>Experience</h2></div>
         <div class="jobs">
           <article>
             <p class="when">Aug 2019 &ndash; Present</p>
@@ -300,18 +276,18 @@
     <section id="skills" class="alt">
       <div class="container two">
         <div>
-          <h2>Skills</h2>
+          <p class="kicker">Toolbox</p><h2>Skills</h2>
           <dl class="skills">
-            <div><dt>Generative AI</dt><dd>RAG with OpenSearch, agentic AI, LangGraph, MCP, Amazon Bedrock, Amazon Comprehend, LLM-as-judge, OpenAI Evals</dd></div>
-            <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, PyMC, PyOD, Bayesian modeling, time series, A/B testing, SHAP, LIME</dd></div>
-            <div><dt>MLOps and cloud</dt><dd>SageMaker, ECS, Lambda, MLflow, Optuna, Kubernetes, Terraform, CloudFormation, Jenkins, Spinnaker</dd></div>
-            <div><dt>Data</dt><dd>PySpark, Databricks, AWS Glue, Kafka, Pandas</dd></div>
-            <div><dt>Observability</dt><dd>Splunk, Dynatrace, Grafana, CloudWatch</dd></div>
-            <div><dt>Languages</dt><dd>Python, Java</dd></div>
+            <div><dt>Generative AI</dt><dd><ul class="chips"><li>RAG with OpenSearch</li><li>Agentic AI</li><li>LangGraph</li><li>MCP</li><li>Amazon Bedrock</li><li>Amazon Comprehend</li><li>LLM-as-judge</li><li>OpenAI Evals</li></ul></dd></div>
+            <div><dt>Machine learning</dt><dd><ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>PyMC</li><li>PyOD</li><li>Bayesian modeling</li><li>Time series</li><li>A/B testing</li><li>SHAP</li><li>LIME</li></ul></dd></div>
+            <div><dt>MLOps and cloud</dt><dd><ul class="chips"><li>SageMaker</li><li>ECS</li><li>Lambda</li><li>MLflow</li><li>Optuna</li><li>Kubernetes</li><li>Terraform</li><li>CloudFormation</li><li>Jenkins</li><li>Spinnaker</li></ul></dd></div>
+            <div><dt>Data</dt><dd><ul class="chips"><li>PySpark</li><li>Databricks</li><li>AWS Glue</li><li>Kafka</li><li>Pandas</li></ul></dd></div>
+            <div><dt>Observability</dt><dd><ul class="chips"><li>Splunk</li><li>Dynatrace</li><li>Grafana</li><li>CloudWatch</li></ul></dd></div>
+            <div><dt>Languages</dt><dd><ul class="chips"><li>Python</li><li>Java</li></ul></dd></div>
           </dl>
         </div>
         <div>
-          <h2>Education</h2>
+          <p class="kicker">Learning</p><h2>Education</h2>
           <div class="edu"><h3>M.S. in Machine Learning &amp; Data Science</h3><p>Bellevue University, Nebraska<br />2024 &ndash; 2026</p></div>
           <div class="edu"><h3>Bachelor of Engineering</h3><p>BMS College of Engineering, India</p></div>
         </div>
